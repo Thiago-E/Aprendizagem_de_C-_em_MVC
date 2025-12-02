@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\49631963870\\Desktop\\Back-End\\MVC\\CadAluno\\CadAluno.csproj",
+      "projectUniqueName": "C:\\Users\\49631963870\\Desktop\\MVC\\CadAluno\\CadAluno.csproj",
       "projectName": "CadAluno",
-      "projectPath": "C:\\Users\\49631963870\\Desktop\\Back-End\\MVC\\CadAluno\\CadAluno.csproj",
+      "projectPath": "C:\\Users\\49631963870\\Desktop\\MVC\\CadAluno\\CadAluno.csproj",
       "packagesPath": "C:\\Users\\49631963870\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\49631963870\\Desktop\\Back-End\\MVC\\CadAluno\\obj\\",
+      "outputPath": "C:\\Users\\49631963870\\Desktop\\MVC\\CadAluno\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\49631963870\\AppData\\Roaming\\NuGet\\NuGet.Config"

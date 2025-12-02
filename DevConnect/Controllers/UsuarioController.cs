@@ -8,12 +8,11 @@ using Microsoft.Extensions.Logging;
 
 namespace DevConnect.Controllers
 {
-    [Route("[controller]")]
-    public class FrutasController : Controller
+    public class UsuarioController : Controller
     {
-        private readonly ILogger<FrutasController> _logger;
+        private readonly ILogger<UsuarioController> _logger;
 
-        public FrutasController(ILogger<FrutasController> logger)
+        public UsuarioController(ILogger<UsuarioController> logger)
         {
             _logger = logger;
         }

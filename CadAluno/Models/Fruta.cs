@@ -20,4 +20,5 @@ namespace CadAluno.Models
     public string Categoria;
 
     }
+
 }

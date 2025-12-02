@@ -1,0 +1,15 @@
+@model List<CadAluno.Models.Aluno>
+
+<h1>Pagina de Alunos</h1>
+
+
+<h2>Lista de Alunos</h2>
+
+
+@foreach( var aluno in Model){
+    <p>
+        Id: @aluno.ID <br>
+        Nome: @aluno.Nome <br>
+        Cor: @aluno.idade <br>
+    </p>
+}
