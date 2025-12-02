@@ -1,0 +1,14 @@
+@model List<CadAluno.Models.Fruta>
+
+<h1>Pagina de Frutas</h1>
+
+<h2>Lista de Frutas</h2>
+
+@foreach( var Fruta in Model){
+    <p>
+        Id: @Fruta.id <br>
+        Nome: @Fruta.Nome <br>
+        Cor: @Fruta.Cor <br>
+        Categoria: @Fruta.Categoria <br>
+    </p>
+}
