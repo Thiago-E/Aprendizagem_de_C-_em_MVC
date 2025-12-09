@@ -7,23 +7,27 @@ namespace CadAluno.Controllers
     {
         private readonly ILogger<FrutasController> _logger;
 
-        public FrutasController(ILogger<FrutasController> logger)
+        public readonly CadAlunoContext _context;
+
+        public FrutasController(ILogger<FrutasController> logger, CadAlunoContext context)
         {
             _logger = logger;
+            _context = context;
         }
 
         // Criar uma lista de Frutas
-        private static List<Fruta> frutas = new List<Fruta>
-        {
-            new Fruta{ id = 1, Nome = "Maça" , Cor = "Vermelha", Categoria ="Tropical"},
-            new Fruta{ id = 2, Nome = "Banana" , Cor = "Amarela", Categoria ="Tropical"},
-            new Fruta{ id = 3, Nome = "Uva" , Cor = "Roxa", Categoria = "Tropical"},
-            new Fruta{ id = 3, Nome = "Limão" , Cor = "Verde", Categoria = "Citrica"},
-            new Fruta{ id = 3, Nome = "Abacaxi" , Cor = "Amarela", Categoria = "Citrica"},
-        };
+        // private static List<Fruta> frutas = new List<Fruta>
+        // {
+        //     new Fruta{ id = 1, Nome = "Maça" , Cor = "Vermelha", Categoria ="Tropical"},
+        //     new Fruta{ id = 2, Nome = "Banana" , Cor = "Amarela", Categoria ="Tropical"},
+        //     new Fruta{ id = 3, Nome = "Uva" , Cor = "Roxa", Categoria = "Tropical"},
+        //     new Fruta{ id = 3, Nome = "Limão" , Cor = "Verde", Categoria = "Citrica"},
+        //     new Fruta{ id = 3, Nome = "Abacaxi" , Cor = "Amarela", Categoria = "Citrica"},
+        // };
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
+            var frutas = await _context.Fruta.ToListAsync();
             return View(frutas);
         }
         
@@ -34,10 +38,10 @@ namespace CadAluno.Controllers
 
         public IActionResult Create(Fruta fruta)
         {
-            //salvar no array
-            fruta.id = frutas.Max(f => f.id) + 1;
-            //salvar no array
-            frutas.Add(fruta);
+            // //salvar no array
+            // fruta.id = frutas.Max(f => f.id) + 1;
+            // //salvar no array
+            // frutas.Add(fruta);
             //redirecionar o usuario para a Index
             return RedirectToAction("Index");
         }
@@ -45,11 +49,11 @@ namespace CadAluno.Controllers
 
         public IActionResult Citricas()
         {
-            return View(frutas);
+            return View();
         }
         public IActionResult Tropicais()
         {
-            return View(frutas);
+            return View();
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

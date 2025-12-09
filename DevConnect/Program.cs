@@ -1,4 +1,11 @@
+using DevConnect.Contexts;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<DevConnectContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DevCon_Windows"))
+);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();

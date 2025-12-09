@@ -1,51 +1,60 @@
 ﻿@{
-    ViewData["Title"] = "DevConnect";
+  ViewData["Title"] = "DevConnect";
 }
+
+<script defer>
+  const UsuarioNovoCadastrado = "@TempData[key: "UsuarioNovoCadastrado"]";
+
+  if (usuarioNovoCadastrado == "Cadastrado") {
+    alert("Usuario Cadastrado com sucesso! 😎");
+  }
+
+</script>
 
 <link rel="stylesheet" href="~/css/login.css" />
 
- <h1>Tela Principal login</h1>
-    <main>
-        <div>
-        <!-- Formulário -->
-          <form id="formulario">
+<h1>Tela Principal login</h1>
+<main>
+  <div>
+    <!-- Formulário -->
+    <form id="formulario">
 
-            <img src="../images/Propriedade 1=Padrão.svg" alt="Logo-DevConnection">
+      <img src="../images/Propriedade 1=Padrão.svg" alt="Logo-DevConnection">
 
-            <div>
-            <label for="">Nome de usuario </label>
-            <input type="text" name="" id="">
-            </div>
-            
-            <div>
-            <label for="">Senha</label>
-            <input type="password" name="" id="">
-            </div>
-            <button type="submit" class="formulario-botao-azul">Entrar</button>
-            <p>ou</p>
+      <div>
+        <label for="">Nome de usuario </label>
+        <input type="text" name="" id="">
+      </div>
 
-            <a href="#">Esqueceu a senha?</a>
+      <div>
+        <label for="">Senha</label>
+        <input type="password" name="" id="">
+      </div>
+      <button type="submit" class="formulario-botao-azul">Entrar</button>
+      <p>ou</p>
 
-          </form>
+      <a href="#">Esqueceu a senha?</a>
+
+    </form>
 
 
-        <!-- seção cadastro -->
-          <section id="cadastro">
+    <!-- seção cadastro -->
+    <section id="cadastro">
 
-            <p> Não tem uma conta? <a href="../pages/cadastro.html"> Cadastre-se </a></p>
+      <p> Não tem uma conta? <a asp-controller="Usuario" asp-action="Index"> Cadastre-se </a></p>
 
-          </section>
+    </section>
 
-          <p id="informação-aplicativo">obtenha o app</p>
-        <!-- seção instalação -->
+    <p id="informação-aplicativo">obtenha o app</p>
+    <!-- seção instalação -->
 
-        
-          <section id="secao-instalacao">
-            
-            <img src="../images/app-store.svg" alt="app apple store">
-            
-            <img src="../images/google-play.svg"" alt="app google-play">
-          </section>
 
-        </div>
-    </main>
+    <section id="secao-instalacao">
+
+      <img src="../images/app-store.svg" alt="app apple store">
+
+      <img src="../images/google-play.svg"" alt=" app google-play">
+    </section>
+
+  </div>
+</main>

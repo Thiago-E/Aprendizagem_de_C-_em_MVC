@@ -1,96 +1,66 @@
-<link rel="stylesheet" href="~/css/global.css" />
+@model DevConnect.Models.TbUsuario
+<link rel="stylesheet" href="~/css/cadastro.css">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Thiago">
-    <meta name="description" content="Site da empresa DevConnect">
+<script defer>
+  const usuarioNovoCadastrado = "@ViewBag.UsuarioNovoCadastrado";
 
-    <title>Perfil - DevConnect</title>
+  if (usuarioNovoCadastrado == "Nao cadastrado") {
+    alert("Usuario não cadastrado! Tente Novamente 😞");
+  }
 
-    <!-- EMMET link:favicon-->
-    <link rel="shortcut icon" href="../images/Propriedade 1=Padrão.svg" type="image/x-icon">
-
-    <!-- emmet css LINK:CSS-->
-    <link rel="stylesheet" href="~/css/perfil.css">
-
-</head>
-
-<header id="cabecalho">
-    <nav>
-        <a id="logo-desktop" href="./feed.html">
-            <img src="../images/Propriedade 1=Padrão.svg" alt="logo da empresa"> </a>
-
-        <a id="logo-mobile" href="./feed.html">
-            <img src="../images/Propriedade 1=Variante 3.svg" alt="logo da empresa"> </a>
+</script>
 
 
-        <div class="cabecalho-acoes">
+<h1>Tela Principal login</h1>
+<main>
+  <div>
+    <!-- Formulário -->
+    <form id="formulario" class="estilo-formulario" enctype="multipart/form-data" asp-action="Index"
+      asp-controller="Usuario">
 
-            <a href="#">
-                <img src="../images/icone-casa-azul.svg" alt="">
-            </a>
+      <img src="../images/DevConnect.svg" alt="Logo-DevConnection">
 
-            <a href="#">
-                <img src="../images/icone-coracao-azul.svg" alt="">
-            </a>
+      </p>Cadastra-se para a comunidade exclusiva de desenvolvedores <p>
 
-            <a href="#">
-                <img class="foto-perfil" src="../images/kanye west - Copia.jpg" alt="">
-            </a>
-        </div>
-
-    </nav>
-</header>
-  <!-- Perfil -->
-   <header>
-       <section class="profile">
-           <img src="../images/kanye west - Copia.jpg" alt="Foto de Perfil" class="profile-pic">
-           <div class="profile-info">
-               <h2>Kanye_West</h2>
-               <p>3 publicações     •      200 seguindo     •     1945 Seguidores</p>
-               <h3>Kanye Omari West</h3>
-               <div class="buttons">
-                   <button class="edit">Editar perfil</button>
-                   <button class="logout">Sair</button>
-                </div>
-            </div>
-        </section>
-    </header>
-    <main>
-  <!-- Publicações -->
-  <section class="posts">
-    <h2><img src="../images/icone-galeria-preto.svg" alt="">Publicações</h2>
-
-    <div class="post">
-      <h3>Kanye_West</h3>
-      <p>Saudades do meu mano P.Diddy</p>
-      <div class="post-info">
-        <span><img src="../images/icone-coracao-preto.svg" alt="">55k</span>
-        <span><img src="../images/icone-comentario-preto.svg" alt=""></span>
+      <div>
+        <label for="">Nome e Sobrenome</label>
+        <input type="text" asp-for="NomeCompleto">
       </div>
-      <a href="#">Ver todos os comentários</a>
-    </div>
-
-    <div class="post">
-      <h3>Kanye_West</h3>
-      <p>Comida da festa estava boa em P.Diddy</p>
-      <div class="post-info">
-        <span><img src="../images/icone-coracao-preto.svg" alt=""> 55k</span>
-        <span><img src="../images/icone-comentario-preto.svg" alt=""></span>
+      <div>
+        <label for="type">Nome de usuario</label>
+        <input type="text" asp-asp-for="NomeDeUsuario">
       </div>
-      <a href="#">Ver todos os comentários</a>
-    </div>
-
-    <div class="post">
-      <h3>Kanye_West</h3>
-      <p>Piscina da festa estava boa!</p>
-      <div class="post-info">
-        <span><img src="../images/icone-coracao-preto.svg" alt=""> 55k</span>
-        <span><img src="../images/icone-comentario-preto.svg" alt=""></span>
+      <div>
+        <label for="">E-mail</label>
+        <input type="text" asp-for="Email">
       </div>
-      <a href="#">Ver todos os comentários</a>
-    </div>
-  </section>
-</main>
+
+      <div>
+        <label for="">Senha</label>
+        <input type="password" asp-for="Senha">
+      </div>
+
+
+      <div>
+        <label class="formulario-imput-file" for="upload-imagem">Faça o upload da sua imagem aqui</label>
+        <input type="file" name="imagem" id="upload-imagem">
+      </div>
+
+
+      <p>Ao se cadastrar, você concorda com nosso Termos,Politica de dados e Politica de Cookies</p>
+
+      <button type="submit" class="formulario-botao-azul">Cadastra-se</button>
+    </form>
+
+
+    <!-- seção cadastro -->
+    <section id="cadastro">
+
+      <p> Ja tem uma Conta? <a asp-action="Index" asp-controller="Home"> Entre já! </a></p>
+
+    </section>
+
+    </section>
+
+  </div>
 </main>

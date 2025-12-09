@@ -1,0 +1,1 @@
+dotnet ef dbcontext scaffold "Server=NOTE03-S21\SQLEXPRESS;Database=CadAluno;User Id=sa;Password=Senai@134;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -o Models -c CadAlunoContext --data-annotations -f

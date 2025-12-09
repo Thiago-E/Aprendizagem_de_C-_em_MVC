@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CadAluno")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6d1883bbd170591ec7bb7c1b0a87af0b126687a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f48e7e693ec84455ef1c90dcf9e48a9f22b95b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("CadAluno")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CadAluno")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
